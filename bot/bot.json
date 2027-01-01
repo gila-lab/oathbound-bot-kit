@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "game": "oathbound",
+  "name": "My Bot",
+  "about": "Plays by simple rules.",
+  "supports": {
+    "players": [6]
+  }
+}
