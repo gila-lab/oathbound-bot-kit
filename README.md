@@ -173,16 +173,15 @@ Then `cargo arena --vs old` says whether your changes helped.
 | `about` | A line about your bot, up to 140 characters |
 | `supports.players` | Always `[6]` |
 
-You can start with one table size and add more later.
-
 ## Putting it on the site
 
 All of this is on the [Make a bot](https://games.gilalab.dev/bots/make/) page.
 
 1. **Load it.** Connect GitHub and pick your repository from the list. The site fetches the bot from its latest release.
 2. **Try it.** Play some games, or watch it play.
-3. **Rate it.** The page plays your bot against the site's own bots, in your browser, until its rating is settled. This can take
-   hours if your bot thinks for long. Until it is settled, games against your bot don't change anyone's rating.
+3. **Rate it.** The page plays your bot against the site's own bots, in your browser, until its rating is settled. This
+   takes about 5 hours on a computer with 4 cores, however quick your bot is, because the site's bots think long over each move.
+   You can pause it and go on later. Until it is settled, games against your bot don't change anyone's rating.
 4. **Submit it.** You can add a picture. A person looks at every new bot before others can play it. Then people find it under
    **Community bots**, with your name and a link to your repository if that is public.
 
